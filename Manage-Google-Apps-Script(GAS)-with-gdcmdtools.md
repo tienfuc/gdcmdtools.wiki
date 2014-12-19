@@ -1,10 +1,10 @@
-gdcmdtools supports GAS project import/export. You can use the feature to deploy your GAS project, and put your GAS project in source control(ex: github)
+gdcmdtools supports GAS project import/export. 
+You can use the feature to deploy your GAS project, and put your GAS project in source control(ex: github)
 
 > Your GAS project should be standalone script, not container-bound scripts
 (scripts Bound to Google Sheets, Docs, or Forms)
 
-
-* Create your the standalone GAS project on Google Drive. If you don't see "script", try to search "script" in "connect more apps"
+* Create your the standalone GAS project on Google Drive. If you don't see "script", try to search "script" in "connect more apps" and connect "Google Apps Script".
 
 ![1](https://docs.google.com/uc?authuser=1&id=0B2ZOsqPyz09ZV21Sb3dZa1dKOTg&export=download)
 
@@ -19,4 +19,5 @@ ex: https://script.google.com/d/THIS_IS_THE_PROJECT_FILE_ID/edit?folder=xxxxxxx&
 * Update your GAS project with gdput.py
 > $ gdput.py -t gas PROJECT_NAME.json # update GAS project with project file 'PROJECT_NAME.json'
 
-* Reference: https://developers.google.com/apps-script/import-export
+## Reference 
+* https://developers.google.com/apps-script/import-export
