@@ -19,3 +19,4 @@ ex: https://script.google.com/d/THIS_IS_THE_PROJECT_FILE_ID/edit?folder=xxxxxxx&
 * Update your GAS project with gdput.py
 > $ gdput.py -t gas PROJECT_NAME.json # update GAS project with project file 'PROJECT_NAME.json'
 
+* Reference: https://developers.google.com/apps-script/import-export
