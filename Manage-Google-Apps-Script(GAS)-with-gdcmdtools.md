@@ -12,10 +12,10 @@ gdcmdtools supports GAS project import/export. You can use the feature to deploy
 ex: https://script.google.com/d/THIS_IS_THE_PROJECT_FILE_ID/edit?folder=xxxxxxx&usp=drive_web&splash=yes 
 
 * Download the GAS project with gdget.py
-> gdget.py FILE_ID -f json # down files associated with GAS project with id FIELD_ID, you will get PROJECT_NAME.json and the source files.
+> $ gdget.py FILE_ID -f json # down files associated with GAS project with id FIELD_ID, you will get PROJECT_NAME.json and the source files.
 
 * Store the files to version control, like: github.
 
 * Update your GAS project with gdput.py
-> gdput.py -t gas PROJECT_NAME.json # update GAS project with project file 'PROJECT_NAME.json'
+> $ gdput.py -t gas PROJECT_NAME.json # update GAS project with project file 'PROJECT_NAME.json'
 
