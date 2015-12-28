@@ -1,1 +1,0 @@
-1. Download speed: 40 seconds for 944,916,703 byte (GD->Linode)
