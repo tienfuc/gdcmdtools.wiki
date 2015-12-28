@@ -11,3 +11,6 @@
 
 * Save the downloaded file with new file name
 > $ gdget.py THE-FILE-ID --save_as new.txt
+
+* Down files associated with GAS project with FILE_ID to current directory
+> $ gdget.py FILE_ID -f json 
